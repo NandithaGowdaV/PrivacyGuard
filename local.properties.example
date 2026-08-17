@@ -1,0 +1,3 @@
+## This file must be named "local.properties" (not tracked in version control).
+## Point sdk.dir at your local Android SDK installation.
+sdk.dir=/path/to/Android/Sdk

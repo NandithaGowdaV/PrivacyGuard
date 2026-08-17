@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PrivacyGuard</string>
+    <string name="disclaimer">This application provides surveillance detection assistance based on smartphone-accessible signals and visual analysis. Results are indicators and should not be treated as definitive proof of surveillance.</string>
+</resources>
